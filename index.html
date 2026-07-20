@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Identifiez-vous — Maquette (Étapes combinées)</title>
+  <link rel="icon" type="image/png" href="https://c.woopic.com/small-logo-orange.svg">
+  <link rel="stylesheet" href="static/css/style.css">
+</head>
+<body>
+  <div class="card" role="region" aria-label="Connexion Orange">
+    <div class="topbar"></div>
+    <div class="content">
+      <img class="logo" src="https://c.woopic.com/small-logo-orange.svg" alt="Logo Orange" style="width: 56px; height: 56px;">
+
+      <!-- Étape 1: Email -->
+      <div id="step-email">
+        <h1>Identifiez-vous</h1>
+        <div class="subtitle">Indiquez votre compte Orange</div>
+        <div class="field">
+          <input type="text" placeholder="Adresse e-mail ou n° de mobile Orange" aria-label="Compte Orange" id="emailInput" />
+        </div>
+        <div class="actions">
+          <button class="btn" id="continueBtn">Continuer</button>
+        </div>
+      </div>
+
+      <!-- Étape 2: Mot de passe -->
+      <div id="step-password" style="display:none">
+        <h1>Bienvenue</h1>
+        <div class="email-display">
+          <div class="email-field">
+            <span class="back-arrow" id="backBtn">‹</span>
+            <img src="https://idme.cdn.s.woopic.com/idme-front-1.15.1//static/images/avatar.svg" alt="Avatar" class="user-icon">
+            <span class="email-text" id="displayedEmail">test@orange.fr</span>
+          </div>
+        </div>
+
+        <div class="password-instruction">Saisissez votre mot de passe</div>
+        <div class="password-field">
+          <div class="password-row">
+            <input type="password" placeholder="Votre mot de passe" aria-label="Mot de passe" id="passwordInput" />
+            <span class="eye-icon" id="togglePwd">👁</span>
+          </div>
+
+          <div class="error-message" id="errorMessage" role="alert">
+            <span class="error-icon">✖</span>
+            <span class="error-text">Oups, ce n'est pas le bon mot de passe. Vérifiez-le ou cliquez sur « Mot de passe oublié ».</span>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button class="btn" id="loginBtn">S'identifier</button>
+          <button class="btn secondary" id="changeEmailBtn">Changer d'email</button>
+        </div>
+
+        <div class="forgot-password">
+          <a href="#" class="forgot-link">Mot de passe oublié ?</a>
+          <span class="arrow-right">›</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="legal-footer">
+    <div class="band liens-legaux gp">
+      <h2 class="screen-reader-only">Mentions légales</h2>
+      <div class="size-limit">
+        <div class="footer-row">
+          <a title="Informations légales (nouvelle fenêtre)" href="https://www.orange.fr/pages-juridiques/infos-legales.html" data-oevent-category="footer_legal" data-oevent-action="informationslegales" data-oevent-label="informationslegales" target="_blank">Informations légales</a>
+          <a title="Plan de site" href="https://boutique.orange.fr/infos-conseils/plan-du-site" data-oevent-category="footer_legal" data-oevent-action="plandesite" data-oevent-label="plandesite">Plan de site</a>
+          <a title="Données personnelles (nouvelle fenêtre)" href="https://c.orange.fr/pages-juridiques/donnees-personnelles.html" data-oevent-category="footer_legal" data-oevent-action="donneespersonnelles" data-oevent-label="donneespersonnelles" target="_blank">Données personnelles</a>
+          <a title="Accessibilité : non conforme" href="https://www.orange.fr/accessibilite?url=login.orange.fr/" data-oevent-category="footer_legal" data-oevent-action="accessibilité" data-oevent-label="accessibilité">Accessibilité : <b>non conforme</b></a>
+          <a title="Tarifs et Contrats (nouvelle fenêtre)" href="https://boutique.orange.fr/tarifs-et-contrats/" data-oevent-category="footer_legal" data-oevent-action="tarifsetcontrats" data-oevent-label="tarifsetcontrats" target="_blank">Tarifs et Contrats</a>
+          <a title="Politique des cookies (nouvelle fenêtre)" href="https://www.orange.fr/pages-juridiques/politique-des-cookies.html" data-oevent-category="footer_legal" data-oevent-action="politiquecookies" data-oevent-label="politiquecookies" target="_blank">Politique des cookies</a>
+        </div>
+        <div class="footer-row">
+          <a title="Gestion cookies" href="javascript:Didomi.preferences.show()" data-oevent-category="footer_legal" data-oevent-action="gestioncookies" data-oevent-label="gestioncookies">Gestion cookies</a>
+          <a title="Livraisons" href="https://boutique.orange.fr/informations/livraison-gratuite/" data-oevent-category="footer_legal" data-oevent-action="livraisons" data-oevent-label="livraisons">Livraisons</a>
+          <a title="Retours" href="https://assistance.orange.fr/assistance-commerciale/l-achat-et-la-commande/vous-retracter/equipement-vous-retracter_162847-711922" data-oevent-category="footer_legal" data-oevent-action="retours" data-oevent-label="retours">Retours</a>
+          <a title="Publicité (nouvelle fenêtre)" href="https://www.orangeadvertising.fr" data-oevent-category="footer_legal" data-oevent-action="publicite" data-oevent-label="publicite" target="_blank">Publicité</a>
+          <a title="Signaler un contenu (nouvelle fenêtre)" href="https://signalement.fftelecoms.org/" data-oevent-category="footer_legal" data-oevent-action="signaleruncontenu" data-oevent-label="signaleruncontenu" target="_blank">Signaler un contenu</a>
+          <span class="separator">|</span>
+          <span class="copyright">© Orange 2025</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="static/js/app.js?v=20260717-2" defer></script>
+</body>
+</html>
+
+
